@@ -1,0 +1,14 @@
+{
+  "name": "Stokrafi Mobile (Flutter)",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
+  "features": {
+    "ghcr.io/devcontainers/features/flutter:1": { "version": "stable" }
+  },
+  "forwardPorts": [8080],
+  "postCreateCommand": "cd mobile && flutter pub get",
+  "customizations": {
+    "vscode": {
+      "extensions": ["dart-code.flutter", "dart-code.dart-code"]
+    }
+  }
+}
